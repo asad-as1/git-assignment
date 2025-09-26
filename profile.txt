@@ -1,2 +1,3 @@
 name- Mohd Asad Ansari
 city- Etawah
+Skills: MERN Stack, DSA, java, OOPs
